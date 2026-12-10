@@ -1,0 +1,18 @@
+{
+  "name": "MyTheme",
+  "description": "Dark theme in Catppuccin Mocha colors",
+  "preview": "preview.png",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "authors": [
+    {
+      "name": "Ahinez",
+      "url": "https://github.com/ahinez"
+    }
+  ],
+  "tags": [
+    "dark",
+    "catppuccin"
+  ]
+}
